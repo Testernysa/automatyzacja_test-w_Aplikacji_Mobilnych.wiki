@@ -1,0 +1,1 @@
+<img width="737" alt="image" src="https://github.com/Testernysa/automatyzacja_test-w_Aplikacji_Mobilnych/assets/138409852/473df75c-df5c-481f-921b-a7e51df3ca88">
